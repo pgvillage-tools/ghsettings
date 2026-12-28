@@ -5,7 +5,7 @@ go 1.26.7
 require (
 	github.com/goccy/go-yaml v1.19.2
 	github.com/onsi/ginkgo/v2 v2.40.2
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/gomega v1.47.4
 	github.com/spf13/cobra v1.10.2
 )
 
